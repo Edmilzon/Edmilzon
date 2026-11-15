@@ -1,10 +1,12 @@
-# Edmilzon Tudela
+# Ariel Edmilzon Luna Tudela
 
-### Software Developer · Backend, Web and Mobile
+### Software Developer · Web, Backend and Mobile
 
-Cochabamba, Bolivia · Systems Engineering student at UMSS (8th semester; expected graduation: 2027)
+Cochabamba, Bolivia · Systems Engineering at UMSS (8th semester; expected graduation: 2027)
 
-[Portfolio](https://edmilzon-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela) · [Email](mailto:edmilzon.luna@gmail.com)
+[Portfolio](https://edmilzon-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Email](mailto:edmilzon.luna@gmail.com)
+
+**Available for new opportunities.**
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,ts,react,nextjs,nestjs,flutter,dart,kotlin,postgres,git,github&perline=6" alt="Java, Spring, TypeScript, React, Next.js, NestJS, Flutter, Dart, Kotlin, PostgreSQL, Git and GitHub" />
@@ -14,61 +16,59 @@ Cochabamba, Bolivia · Systems Engineering student at UMSS (8th semester; expect
 
 ## Profile
 
-I build web and mobile applications for business workflows. I have contributed to management systems for pharmacies, auto parts and cafés, as well as education and food-waste reduction products. I focus on turning operational rules into dependable workflows for sales, inventory, purchasing, orders, authentication and API integrations.
+I build web and mobile applications for business workflows. I have contributed to management systems for pharmacies, auto parts and cafés, and built projects such as Eco Bocado and a course platform. I focus on connecting operational rules with interfaces, APIs and data that support day-to-day work.
 
 ## Professional experience
 
-### Software Developer | 2026
+### Software Developer · Soft-Craft-Bol · July–November 2026
 
-Contributed to management applications across pharmacy, auto parts and café operations, using Java, Spring Boot, React and TypeScript.
+Contributed to management applications with Java, Spring Boot, React and TypeScript, working with the team on features for different business areas:
 
-- **Pharmacy:** built sales, partial-return and cancellation flows; also worked on purchasing, products, stock and batch management.
-- **Auto parts:** implemented product, stock-control and supplier-purchasing features.
-- **Café:** worked on batch management, ingredient assignment, stock, preparation and promotions.
+- **Pharmacy:** implemented a paginated REST endpoint for the point-of-sale catalog with search and filters; integrated AGEMED product queries and synchronization; and contributed to navigation, product-image and Kardex-view improvements.
+- **Auto parts:** contributed to APIs and modules for bulk and credit purchases, suppliers, branches and point of sale.
+- **Café:** collaborated on grouped queries for point of sale, purchasing, receiving, sales and inventory, and on interface improvements for production, recipes and history.
+
+### Software Developer · Universidad Mayor de San Simón (UMSS) · May–November 2024
+
+**Paid experience · Next.js · NestJS · PostgreSQL**
+
+Worked within UMSS on the PBI Scholarship System. On a four-person team, I implemented student registration from CSV and assignment by area and level for scholarship calls and teacher evaluation.
+
+- [PBI frontend](https://github.com/Edmilzon/frontend_PBI)
 
 ## Featured projects
 
-### Eco Bocado (FoodSave) · Mobile app and API
+### Eco Bocado · Mobile app and API
 
-**Flutter · Dart · NestJS · PostgreSQL · TypeORM · JWT**
+**Flutter · Dart · NestJS · PostgreSQL · TypeORM**
 
-Built the mobile app and backend for listing discounted surplus food with availability windows, locating restaurants and managing pickup orders. The public repository documents QR and cash payment flows.
+Developed the mobile app and its API to list discounted food surplus with an availability period, confirm orders, coordinate pickup and send preparation updates.
 
 - [Flutter app](https://github.com/Edmilzon/reduccion_desperdicio_alimentos)
-- [NestJS backend](https://github.com/Edmilzon/reduccion_desperdicio_backend)
-
-### UMSS Scholarship System (PBI) · Academic platform
-
-**Next.js · NestJS · PostgreSQL**
-
-On a four-developer team, implemented student registration from CSV and assignment by area and level. The platform supports scholarship calls and teacher evaluation.
-
-- [Frontend](https://github.com/Edmilzon/frontend_PBI)
-
-### Financial Management · Android app in progress
-
-**Kotlin · Jetpack Compose · Neon Auth · Neon Data API**
-
-Building a native Android app with Neon authentication. Sessions are protected with Android Keystore. Local transaction storage and financial queries are still in progress, so the app is not ready to store real financial data.
-
-- [Repository](https://github.com/Edmilzon/administracion_financiera)
+- [NestJS API](https://github.com/Edmilzon/reduccion_desperdicio_backend)
 
 ### Course platform · Web
 
 **Next.js · NestJS · PostgreSQL**
 
-An educational platform with student, teacher and administrator roles, courses and progress tracking.
+An education platform with student, teacher and administrator profiles, courses and progress tracking.
 
 - [Frontend](https://github.com/Edmilzon/plataforma_cursos_frontend)
 - [Backend](https://github.com/Edmilzon/plataforma_cursos_backend)
 
+### Financial management · Android in progress
+
+**Kotlin · Jetpack Compose · Neon Auth**
+
+A native Android app with authentication. Transaction persistence and financial queries are still in development, so the app is not ready to store real financial data.
+
+- [Repository](https://github.com/Edmilzon/administracion_financiera)
+
 ## Technologies and practices
 
-**Development:** Java, Spring Boot, TypeScript, React, Next.js, NestJS, Flutter and Dart.
-
-**Data and integration:** PostgreSQL, JPA, TypeORM, REST APIs, JWT and WebSocket.
-
-**Quality and delivery:** Cypress, GitHub Actions and Jenkins.
+- **Backend:** Java, Spring Boot, NestJS, Node.js, REST APIs, JWT and WebSocket.
+- **Web and mobile:** TypeScript, JavaScript, React, Next.js, Flutter, Dart and Kotlin.
+- **Data and delivery:** PostgreSQL, JPA, TypeORM, Cypress, GitHub Actions, Jenkins and Linux.
 
 ## Education
 
@@ -77,4 +77,4 @@ An educational platform with student, teacher and administrator roles, courses a
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/edmilzon-tudela) · [Portfolio](https://edmilzon-dev.vercel.app) · [Email](mailto:edmilzon.luna@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Portfolio](https://edmilzon-dev.vercel.app) · [Email](mailto:edmilzon.luna@gmail.com)
