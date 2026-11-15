@@ -27,6 +27,7 @@ Contributed to management applications with Java, Spring Boot, React and TypeScr
 - **Pharmacy:** implemented a paginated REST endpoint for the point-of-sale catalog with search and filters; integrated AGEMED product queries and synchronization; and contributed to navigation, product-image and Kardex-view improvements.
 - **Auto parts:** contributed to APIs and modules for bulk and credit purchases, suppliers, branches and point of sale.
 - **Café:** collaborated on grouped queries for point of sale, purchasing, receiving, sales and inventory, and on interface improvements for production, recipes and history.
+- **Multi-store system:** contributed to the React/TypeScript frontend and the Java 21, Spring Boot and PostgreSQL API. Worked on point-of-sale, purchasing and inventory flows, including discounts and cash rounding, purchase-based costs and prices, branch-scoped promotions, and query/index optimization.
 
 ### Software Developer · Universidad Mayor de San Simón (UMSS) · May–November 2024
 

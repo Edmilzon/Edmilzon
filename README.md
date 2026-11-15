@@ -27,6 +27,7 @@ Contribuí a aplicaciones de gestión con Java, Spring Boot, React y TypeScript,
 - **Farmacia:** implementé un endpoint REST paginado para el catálogo del punto de venta, con búsqueda y filtros; integré consultas y sincronización de productos AGEMED, y contribuí a mejoras de navegación, imágenes y vistas de Kardex.
 - **Autopartes:** contribuí a APIs y módulos para compras masivas y a crédito, proveedores, sucursales y punto de venta.
 - **Cafetería:** colaboré en consultas agrupadas para punto de venta, compras, recepción, ventas e inventario, y en mejoras de interfaz para producción, recetas e historial.
+- **Sistema multitienda:** contribuí al frontend con React y TypeScript y a la API con Java 21, Spring Boot y PostgreSQL. Trabajé en flujos de punto de venta, compras e inventario, con descuentos y redondeo de caja, costos y precios derivados de compras, promociones por sucursal y optimización de consultas e índices.
 
 ### Desarrollador de software · Universidad Mayor de San Simón (UMSS) · mayo–noviembre de 2024
 
