@@ -2,7 +2,7 @@
 
 ### Software Developer · Web, Backend and Mobile
 
-Cochabamba, Bolivia · Systems Engineering at UMSS (8th semester; expected graduation: 2027)
+Cochabamba, Bolivia · Systems Engineering at UMSS (9th semester; expected graduation: 2027)
 
 [Portfolio](https://edmilzon-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Email](mailto:edmilzon.luna@gmail.com)
 
@@ -20,7 +20,7 @@ I build web and mobile applications for business workflows. I have contributed t
 
 ## Professional experience
 
-### Software Developer · Soft-Craft-Bol · July–November 2026
+### Software Developer · Soft-Craft-Bol · July–December 2026
 
 Contributed to management applications with Java, Spring Boot, React and TypeScript, working with the team on features for different business areas:
 
@@ -57,11 +57,33 @@ An education platform with student, teacher and administrator profiles, courses 
 - [Frontend](https://github.com/Edmilzon/plataforma_cursos_frontend)
 - [Backend](https://github.com/Edmilzon/plataforma_cursos_backend)
 
-### Financial management · Android in progress
+### Lema · Import platform (thesis project, in development)
+
+**Angular · Spring Boot · Java 21 · PostgreSQL**
+
+Platform with administrator, importer and buyer profiles: catalog, orders, shipments with tracking and operational reports. JWT API, Flyway migrations, Docker and GitHub Actions CI. Private repositories.
+
+### MicroRestore AI · Microscopy Hackathon 2026
+
+**TypeScript · JavaScript · Vercel · GitHub Actions**
+
+Microscopy image reconstruction with per-pixel uncertainty: 122 images scored on the official server, NRMSE 0.055 and 90 % coverage at 0.890, with no neural networks.
+
+- [Repository](https://github.com/Edmilzon/microrestore) · [Demo](https://microrestore-frontend.vercel.app)
+
+### CDCI · CI/CD platform
+
+**Next.js · Spring Boot · PostgreSQL**
+
+Web platform with session authentication, roles and permissions, and auditing.
+
+- [Frontend](https://github.com/Edmilzon/ci-cd_front) · [Backend](https://github.com/Edmilzon/ci-cd_back)
+
+### Nexo Finanzas · Android
 
 **Kotlin · Jetpack Compose · Neon Auth**
 
-A native Android app with authentication. Transaction persistence and financial queries are still in development, so the app is not ready to store real financial data.
+Native Android app for shared finances, with budgets, recurring transactions and offline operation.
 
 - [Repository](https://github.com/Edmilzon/administracion_financiera)
 
@@ -69,12 +91,13 @@ A native Android app with authentication. Transaction persistence and financial 
 
 - **Backend:** Java, Spring Boot, NestJS, Node.js, REST APIs, JWT and WebSocket.
 - **Web and mobile:** TypeScript, JavaScript, React, Next.js, Flutter, Dart and Kotlin.
-- **Data and delivery:** PostgreSQL, JPA, TypeORM, Cypress, GitHub Actions, Jenkins and Linux.
+- **Data and delivery:** PostgreSQL, JPA, TypeORM, Cypress, GitHub Actions, Jenkins, Docker and Linux.
 
 ## Education
 
-- **Systems Engineering**, Universidad Mayor de San Simón (UMSS) · 8th semester · expected graduation in 2027.
+- **Systems Engineering**, Universidad Mayor de San Simón (UMSS) · 9th semester · expected graduation in 2027.
 - **Linux academic activities facilitator**, UMSS · 120 hours · April 2026.
+- **Network routing** and **Packet Tracer** (20 hours each, 2026), **Spring Boot** and **Algorithms** (20 hours each, 2024), **Ethical Hacking** (24 hours, 2024) and **React update workshop** (2024), UMSS.
 
 ## Contact
 
