@@ -1,104 +1,65 @@
+<img src="res/foto.jpeg" alt="Ariel Edmilzon Luna Tudela" width="132" align="right" />
+
 # Ariel Edmilzon Luna Tudela
 
-### Desarrollador de software · Web, backend y móvil
+**Desarrollador de software full stack** · Java, Spring Boot, React y Angular
+Cochabamba, Bolivia · Ingeniería de Sistemas en la UMSS (9.º semestre, egreso 2027)
 
-Cochabamba, Bolivia · Ingeniería en Sistemas en la UMSS (9.º semestre; egreso previsto: 2027)
+![Disponible ahora](https://img.shields.io/badge/Disponible-ahora-0b7a55?style=flat-square)
+![Modalidad](https://img.shields.io/badge/Modalidad-presencial%20%C2%B7%20h%C3%ADbrido%20%C2%B7%20remoto-2b3fff?style=flat-square)
 
 [Portafolio](https://edmilzon-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Correo](mailto:edmilzon.luna@gmail.com)
 
-**Disponible para nuevas oportunidades laborales.**
+<br clear="right" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,react,nextjs,nestjs,flutter,dart,kotlin,postgres,git,github&perline=6" alt="Java, Spring, TypeScript, React, Next.js, NestJS, Flutter, Dart, Kotlin, PostgreSQL, Git y GitHub" />
-</p>
+Construyo sistemas de ventas, compras e inventario, de la API a la pantalla. Busco un puesto de desarrollo de software o de inteligencia artificial.
 
-**English version:** [README.en.md](README.en.md)
+## Resultados
 
-## Perfil
+| | |
+|---|---|
+| **4 sistemas de gestión** | Soft-Craft-Bol: farmacia, autopartes, cafetería y multitienda |
+| **NRMSE 0,055** | 122 imágenes evaluadas por el servidor oficial del Microscopy Hackathon 2026 |
+| **10 restaurantes** | En la beta de Eco Bocado, app móvil y API |
+| **7 certificaciones** | Linux, redes, seguridad, Spring Boot, algoritmos y React |
 
-Desarrollo aplicaciones web y móviles para procesos de negocio. He colaborado en sistemas de gestión para farmacia, autopartes y cafetería, además de proyectos como Eco Bocado y una plataforma de cursos. Me interesa conectar las reglas operativas con interfaces, APIs y datos que faciliten el trabajo diario.
+## Experiencia
 
-## Experiencia profesional
+**Desarrollador de software · Soft-Craft-Bol** · julio–diciembre de 2026
+Java 21, Spring Boot, React, TypeScript y PostgreSQL.
 
-### Desarrollador de software · Soft-Craft-Bol · julio–diciembre de 2026
+- **Farmacia:** endpoint REST paginado con búsqueda y filtros para el punto de venta; sincronización de productos AGEMED; vistas de Kardex.
+- **Autopartes:** APIs de compras masivas y a crédito, proveedores y sucursales.
+- **Cafetería y multitienda:** consultas de ventas, compras e inventario; descuentos, costos y promociones por sucursal; optimización de consultas e índices.
 
-Contribuí a aplicaciones de gestión con Java, Spring Boot, React y TypeScript, trabajando junto al equipo en funciones para distintos sectores:
-
-- **Farmacia:** implementé un endpoint REST paginado para el catálogo del punto de venta, con búsqueda y filtros; integré consultas y sincronización de productos AGEMED, y contribuí a mejoras de navegación, imágenes y vistas de Kardex.
-- **Autopartes:** contribuí a APIs y módulos para compras masivas y a crédito, proveedores, sucursales y punto de venta.
-- **Cafetería:** colaboré en consultas agrupadas para punto de venta, compras, recepción, ventas e inventario, y en mejoras de interfaz para producción, recetas e historial.
-- **Sistema multitienda:** contribuí al frontend con React y TypeScript y a la API con Java 21, Spring Boot y PostgreSQL. Trabajé en flujos de punto de venta, compras e inventario, con descuentos y redondeo de caja, costos y precios derivados de compras, promociones por sucursal y optimización de consultas e índices.
-
-### Desarrollador de software · Universidad Mayor de San Simón (UMSS) · mayo–noviembre de 2024
-
-**Experiencia remunerada · Next.js · NestJS · PostgreSQL**
-
-Trabajé dentro de la UMSS en el Sistema de Becas PBI. En un equipo de cuatro personas, implementé el registro de estudiantes desde CSV y su asignación por área y nivel para las convocatorias de becas y la evaluación docente.
-
-- [Frontend del Sistema PBI](https://github.com/Edmilzon/frontend_PBI)
+**Desarrollador de software · UMSS, Sistema de Becas PBI** · mayo–noviembre de 2024
+Next.js, NestJS y PostgreSQL, en un equipo de cuatro. Registro de estudiantes desde CSV y asignación por área y nivel. [Frontend](https://github.com/Edmilzon/frontend_PBI)
 
 ## Proyectos destacados
 
-### Eco Bocado · Aplicación móvil y API
+| Proyecto | Qué resuelve | Tecnologías |
+|---|---|---|
+| **Lema** (proyecto de grado, en desarrollo) | Importaciones: catálogo, pedidos, cargas con trazabilidad y reportes. Repos privados. | Angular, Spring Boot, PostgreSQL, Docker |
+| [**MicroRestore AI**](https://github.com/Edmilzon/microrestore) | Reconstrucción de imágenes de microscopía con incertidumbre por píxel. [Demo](https://microrestore-frontend.vercel.app) | TypeScript, Vercel, GitHub Actions |
+| [**Eco Bocado**](https://github.com/Edmilzon/reduccion_desperdicio_alimentos) | Venta de excedentes de comida con pago por QR. [API](https://github.com/Edmilzon/reduccion_desperdicio_backend) | Flutter, NestJS, PostgreSQL |
+| [**CDCI**](https://github.com/Edmilzon/ci-cd_back) | Plataforma de CI/CD con roles, permisos y auditoría. [Frontend](https://github.com/Edmilzon/ci-cd_front) | Next.js, Spring Boot, PostgreSQL |
+| [**Nexo Finanzas**](https://github.com/Edmilzon/administracion_financiera) | Finanzas compartidas en Android, con funcionamiento sin conexión. | Kotlin, Jetpack Compose, Neon |
+| [**Vitals from Camera**](https://github.com/Edmilzon/presage-challenge) | Pulso y respiración en vivo con la cámara web. | Electron, SDK SmartSpectra |
 
-**Flutter · Dart · NestJS · PostgreSQL · TypeORM**
+## Tecnologías
 
-Desarrollé la aplicación móvil y su API para publicar excedentes de comida con descuento y vigencia, confirmar pedidos, coordinar el recojo y enviar avisos de preparación.
-
-- [Aplicación Flutter](https://github.com/Edmilzon/reduccion_desperdicio_alimentos)
-- [API NestJS](https://github.com/Edmilzon/reduccion_desperdicio_backend)
-
-### Plataforma de cursos · Web
-
-**Next.js · NestJS · PostgreSQL**
-
-Plataforma educativa con perfiles de estudiante, profesor y administrador, cursos y seguimiento del progreso.
-
-- [Frontend](https://github.com/Edmilzon/plataforma_cursos_frontend)
-- [Backend](https://github.com/Edmilzon/plataforma_cursos_backend)
-
-### Lema · Plataforma de importaciones (proyecto de grado, en desarrollo)
-
-**Angular · Spring Boot · Java 21 · PostgreSQL**
-
-Plataforma con perfiles de administrador, importador y comprador: catálogo, pedidos, cargas con trazabilidad y reportes operativos. API con JWT, migraciones Flyway, Docker y CI con GitHub Actions. Repositorios privados.
-
-### MicroRestore AI · Microscopy Hackathon 2026
-
-**TypeScript · JavaScript · Vercel · GitHub Actions**
-
-Reconstrucción de imágenes de microscopía con incertidumbre por píxel: 122 imágenes evaluadas en el servidor oficial, NRMSE 0,055 y cobertura del 90 % en 0,890, sin redes neuronales.
-
-- [Repositorio](https://github.com/Edmilzon/microrestore) · [Demo](https://microrestore-frontend.vercel.app)
-
-### CDCI · Plataforma de CI/CD
-
-**Next.js · Spring Boot · PostgreSQL**
-
-Plataforma web con autenticación por sesión, roles y permisos, y auditoría.
-
-- [Frontend](https://github.com/Edmilzon/ci-cd_front) · [Backend](https://github.com/Edmilzon/ci-cd_back)
-
-### Nexo Finanzas · Android
-
-**Kotlin · Jetpack Compose · Neon Auth**
-
-Aplicación Android nativa para finanzas compartidas, con presupuestos, movimientos recurrentes y funcionamiento sin conexión.
-
-- [Repositorio](https://github.com/Edmilzon/administracion_financiera)
-
-## Tecnologías y prácticas
-
-- **Backend:** Java, Spring Boot, NestJS, Node.js, APIs REST, JWT y WebSocket.
-- **Web y móvil:** TypeScript, JavaScript, React, Next.js, Flutter, Dart y Kotlin.
-- **Datos y entrega:** PostgreSQL, JPA, TypeORM, Cypress, GitHub Actions, Jenkins, Docker y Linux.
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,react,angular,nextjs,nestjs,flutter,dart,kotlin,python,postgres,docker,git,github,linux&perline=8" alt="Java, Spring, TypeScript, React, Angular, Next.js, NestJS, Flutter, Dart, Kotlin, Python, PostgreSQL, Docker, Git, GitHub y Linux" />
+</p>
 
 ## Formación
 
-- **Ingeniería en Sistemas**, Universidad Mayor de San Simón (UMSS) · 9.º semestre · egreso previsto en 2027.
-- **Facilitador de actividades académicas de Linux**, UMSS · 120 horas · abril de 2026.
-- **Enrutamiento en redes** y **Packet Tracer** (20 horas cada uno, 2026), **Spring Boot** y **Algoritmos** (20 horas cada uno, 2024), **Ethical Hacking** (24 horas, 2024) y **Actualización en React** (2024), UMSS.
+- **Ingeniería de Sistemas**, UMSS · 9.º semestre · egreso previsto en 2027.
+- Facilitador de clases de Linux (120 h, 2026) · Enrutamiento en redes y Packet Tracer (2026) · Spring Boot y Algoritmos (2024) · Ethical Hacking (2024) · Actualización en React (2024).
+- Inglés A1, en estudio continuo.
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Portafolio](https://edmilzon-dev.vercel.app) · [Correo](mailto:edmilzon.luna@gmail.com)
+edmilzon.luna@gmail.com · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Portafolio](https://edmilzon-dev.vercel.app)
+
+**English version:** [README.en.md](README.en.md)
