@@ -8,11 +8,11 @@ Cochabamba, Bolivia · Systems Engineering at UMSS (9th semester, graduating 202
 ![Available now](https://img.shields.io/badge/Available-now-0b7a55?style=flat-square)
 ![Work mode](https://img.shields.io/badge/Work%20mode-on--site%20%C2%B7%20hybrid%20%C2%B7%20remote-2b3fff?style=flat-square)
 
-[Portfolio](https://edmilzon-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Email](mailto:edmilzon.luna@gmail.com)
+[Portfolio](https://edmilzon-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela/) · [Email](mailto:edmilzon.luna@gmail.com)
 
 <br clear="right" />
 
-I build sales, purchasing and inventory systems, from the API to the screen. I am looking for a software development or AI role.
+I build sales, purchasing and inventory systems, from the API to the screen. I am available for a software development or AI role, and to build custom systems.
 
 ## Results
 
@@ -60,6 +60,6 @@ Next.js, NestJS and PostgreSQL, on a team of four. Student registration from CSV
 
 ## Contact
 
-edmilzon.luna@gmail.com · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Portfolio](https://edmilzon-dev.vercel.app)
+edmilzon.luna@gmail.com · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela/) · [Portfolio](https://edmilzon-dev.vercel.app)
 
 **Versión en español:** [README.md](README.md)

@@ -8,11 +8,11 @@ Cochabamba, Bolivia · Ingeniería de Sistemas en la UMSS (9.º semestre, egreso
 ![Disponible ahora](https://img.shields.io/badge/Disponible-ahora-0b7a55?style=flat-square)
 ![Modalidad](https://img.shields.io/badge/Modalidad-presencial%20%C2%B7%20h%C3%ADbrido%20%C2%B7%20remoto-2b3fff?style=flat-square)
 
-[Portafolio](https://edmilzon-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Correo](mailto:edmilzon.luna@gmail.com)
+[Portafolio](https://edmilzon-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela/) · [Correo](mailto:edmilzon.luna@gmail.com)
 
 <br clear="right" />
 
-Construyo sistemas de ventas, compras e inventario, de la API a la pantalla. Busco un puesto de desarrollo de software o de inteligencia artificial.
+Construyo sistemas de ventas, compras e inventario, de la API a la pantalla. Disponible para un puesto de desarrollo de software o de inteligencia artificial, y para desarrollar sistemas a medida.
 
 ## Resultados
 
@@ -60,6 +60,6 @@ Next.js, NestJS y PostgreSQL, en un equipo de cuatro. Registro de estudiantes de
 
 ## Contacto
 
-edmilzon.luna@gmail.com · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela-5ab03b40b) · [Portafolio](https://edmilzon-dev.vercel.app)
+edmilzon.luna@gmail.com · [LinkedIn](https://www.linkedin.com/in/edmilzon-tudela/) · [Portafolio](https://edmilzon-dev.vercel.app)
 
 **English version:** [README.en.md](README.en.md)
